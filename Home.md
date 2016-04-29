@@ -1,1 +1,1 @@
-# Welcome to the wRebeca wiki!
+Welcome to the wRebeca wiki!

@@ -1,4 +1,3 @@
-# Installation
 wRebeca is written in java and needs the following libraries to work, which are maintained in **lib** folder:
 * antlr-3.5.2-complete: [ANTLR](http://www.antlr.org/), ANother Tool for Language Recognition, is a parser generator which generates a lexer and parser based on your given grammar. 
 * translator: this library provides a translator which use ANTLR to translate a given wRebeca model to its corresponding **java** classes.
